@@ -17,6 +17,9 @@ https://github.com/zoepje/the-client-website/issues/3#event-10560363247
 
 In de daaropvolgende week heb ik de eindresultaten van de squadpagina's gecontroleerd, getest en beoordeeld. Mijn taak was om de beste squadpagina uit te kiezen, wat ik uiteindelijk heb gedaan. Suus heeft vervolgens de twee beste squadpagina's gepresenteerd aan de rest van de klas.
 
+https://github.com/yassirog/the-client-website/issues/4#event-10702170061
+
+
 # Week4
 was er niet bij (Ziek)
 
