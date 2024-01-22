@@ -2,7 +2,7 @@ Deze week stond in het teken van het gezamenlijk geven van een code design & rev
 
 ## issues 
 
-### over H1 
+### gebruik H1 voor je website 
 https://github.com/zoepje/the-client-website/issues/2#event-10560366561
 
 ### groepeer de html elementen met section bv
